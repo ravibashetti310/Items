@@ -1,8 +1,8 @@
 import sys
-shoes=sys.argv[1]
-clothes=sys.argv[2]
-Smartphone=sys.argv[3]
-smartwatch=sys.argv[4]
+shoes=int(sys.argv[1])
+clothes=int(sys.argv[2])
+Smartphone=int(sys.argv[3])
+smartwatch=int(sys.argv[4])
 
 total=shoes+clothes+Smartphone+smartwatch
 print("Total purchase amount",total)
